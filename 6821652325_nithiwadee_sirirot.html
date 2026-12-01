@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>สมัครสมาชิก</title>
+</head>
+<body>
+  <p align="center" style="background-color:rgb(0, 128, 0); color:rgb(255, 255, 255);"><b>ระบบสมาชิก</b></p>
+  <p>กรุณากรอกข้อมูลของท่านในการจองตั๋ว</p>
+  <form>
+    <fieldset>
+      <legend>ข้อมูลส่วนตัว</legend>
+      <! -- ===== 1.เลขบัตรปรัชาชน ===== --</!>
+      <p>
+        <label for="id_card">เลขประจำตัวประชาชน *</label><br>
+        <input type="text" id="id_card" name="id_card"
+          placeholder="เลขประจำตัวประชาชน *"
+          required>
+      </p>
+
+      <fieldset>
+        <! -- ===== 2.ชื่อ-นามสกุล ===== --</!>
+        <table>
+          <tr>
+            <td>
+              <label for="first_name">ชื่อ *</label><br>
+              <input type="text" id="first_name" name="first_name"
+                placeholder="ชื่อ *"
+                required>
+            </td>
+            <td>
+              <label for="last_name">นามสกุล *</label><br>
+              <input type="text" id="last_name" name="last_name"
+                placeholder="นามสกุล *"
+                required>
+            </td>
+          </tr>
+        </table>
+
+        <! -- ===== 3.วันเดือนปีเกิด ===== --</!>
+        <p>
+          <label for="birth_date">วัน/เดือน/ปีเกิด (พ.ศ.)</label><br>
+          <input type="date" id="birth_date" name="birth_date"
+            min="1950-01-01" max="2010-12-31">
+        </p>
+
+        <! -- ===== 4.เพศ ===== --</!>
+        <p>
+          ระบุเพศ<br>
+          <input type="radio" id="male" name="gender" value="male">
+          <label for="male">ชาย</label>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">หญิง</label>
+          <input type="radio" id="other" name="gender" value="other">
+          <label for="other">ไม่ระบุ</label>
+        </p>
+
+        <! -- ===== 5.เบอร์โทรศัพทร์ ===== --</!>
+        <p>
+          <label for="phone">เบอร์โทรศัพท์</label><br>
+          <input type="tel" id="phone" name="phone">
+        </p>
+
+        <! -- ===== 6.สัญชาติ ===== --</!>
+        <p>
+          <label for="nationality">สัญชาติ</label><br>
+          <select id="nationality" name="nationality">
+            <option value=""> - สัญชาติ - </option>
+            <option value="thai">ไทย</option>
+            <option value="other">อื่นๆ</option>
+          </select>
+          <input type="text" id="nationality_other" name="nationality_other"
+            placeholder="ระบุสัญชาติ">
+        </p>
+      </fieldset>
+    </fieldset>
+
+    <hr>
+    <! -- ===== 6.ตั้งค่าอีเมล===== --</!>
+    <fieldset>
+      <legend>ตั้งค่าอีเมล และ รหัสผ่าน</legend>
+      <p>กรุณาระบุอีเมลและกำหนดรหัสผ่านเพื่อใช้ในการเข้าสู่ระบบ</p>
+
+      <table>
+        <tr>
+          <td>
+            <label for="email">อีเมล*</label><br>
+            <input type="email" id="email" name="email"
+              placeholder="อีเมล*"
+              required>
+          </td>
+          <td>
+            <label for="confirm_email">ยืนยันอีเมล*</label><br>
+            <input type="email" id="confirm_email" name="confirm_email"
+              placeholder="ยืนยันอีเมล*"
+              required>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="password">รหัสผ่าน *</label><br>
+            <input type="password" id="password" name="password"
+              placeholder="รหัสผ่าน *"
+              required>
+          </td>
+          <td>
+            <label for="confirm_password">ยืนยันรหัสผ่าน*</label><br>
+            <input type="password" id="confirm_password" name="confirm_password"
+              placeholder="ยืนยันรหัสผ่าน*"
+              required>
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+  </form>
+</body>
+</html>
